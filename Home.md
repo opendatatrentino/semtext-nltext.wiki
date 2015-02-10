@@ -22,7 +22,9 @@ Put this in the dependencies section of your _pom.xml_:
 </dependency>
 ```
 
-#### NLText Usage Example
+#### Usage Examples
+
+##### NLText
 
 ```
        NLTextConverter conv = NLTextConverter.of(
@@ -34,7 +36,7 @@ Put this in the dependencies section of your _pom.xml_:
        SemText semtext = conv.semText(new NLText("ciao"));
 ```
 
-####  SemanticString Usage Example
+#####  SemanticString 
 ```
        SemanticStringConverter conv = SemanticStringConverter.of(
                UrlMapper.of("http://mysite.org/entities/", 
