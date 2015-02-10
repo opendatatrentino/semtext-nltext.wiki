@@ -6,6 +6,21 @@ Currently, we support the following conversions:
   * SemText to SemanticString  
   * SemanticString to SemText
 
+#### Maven
+
+TODO Update 
+
+<!-- SemText is available on Maven Central. To use it, put this in the dependencies section of your _pom.xml_: -->
+
+Put this in the dependencies section of your _pom.xml_:
+
+```
+<dependency>
+  <groupId>eu.trentorise.opendata.semtext</groupId>
+  <artifactId>semtext-nltext</artifactId>
+  <version>0.27.0-SNAPSHOT</version>            
+</dependency>
+
 #### NLText Usage Example
 
 ```
