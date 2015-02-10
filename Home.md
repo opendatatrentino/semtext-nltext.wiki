@@ -20,6 +20,7 @@ Put this in the dependencies section of your _pom.xml_:
   <artifactId>semtext-nltext</artifactId>
   <version>0.27.0-SNAPSHOT</version>            
 </dependency>
+```
 
 #### NLText Usage Example
 
